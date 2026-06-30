@@ -12,7 +12,7 @@
     "url": "https://wordpress.org/support/plugin/facebook-for-woocommerce"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^14.0.0",
+    "@wordpress/scripts": "^32.5.1",
     "sake": "git+https://github.com/skyverge/sake"
   },
   "scripts": {
